@@ -1,0 +1,242 @@
+[
+  {
+    "id": "react-001",
+    "category": "react",
+    "difficulty": "kolay",
+    "question": "React'te state ve props arasındaki fark nedir?",
+    "answer": "Props bileşene dışarıdan gelen ve doğrudan değiştirilmemesi gereken veridir. State ise bileşenin kendi içinde yönettiği ve değişince ekranı yeniden render eden veridir.",
+    "tags": ["state", "props", "component"]
+  },
+  {
+    "id": "react-002",
+    "category": "react",
+    "difficulty": "kolay",
+    "question": "useEffect hook'u ne için kullanılır?",
+    "answer": "Render sonrası çalışması gereken yan etkiler için kullanılır. API isteği, event listener ekleme veya title güncelleme buna örnektir.",
+    "tags": ["hooks", "useEffect", "side-effect"]
+  },
+  {
+    "id": "react-003",
+    "category": "react",
+    "difficulty": "orta",
+    "question": "Controlled component nedir?",
+    "answer": "Form elemanının değerinin React state'i tarafından yönetildiği bileşendir. Input değeri state'ten gelir, değişiklikler onChange ile state'e yazılır.",
+    "tags": ["forms", "state", "controlled-component"]
+  },
+  {
+    "id": "react-004",
+    "category": "react",
+    "difficulty": "kolay",
+    "question": "Liste render ederken key prop'u neden gerekir?",
+    "answer": "React'in listedeki elemanları doğru takip etmesini sağlar. Stabil key kullanmak gereksiz render ve hatalı UI güncellemelerini azaltır.",
+    "tags": ["lists", "key", "render"]
+  },
+  {
+    "id": "react-005",
+    "category": "react",
+    "difficulty": "orta",
+    "question": "useMemo ve useCallback arasındaki fark nedir?",
+    "answer": "useMemo hesaplanan bir değeri, useCallback ise bir fonksiyon referansını memoize eder. İkisi de gereksiz yeniden hesaplama veya render etkisini azaltmak için kullanılır.",
+    "tags": ["hooks", "performance", "memoization"]
+  },
+  {
+    "id": "javascript-001",
+    "category": "javascript",
+    "difficulty": "kolay",
+    "question": "var, let ve const arasındaki fark nedir?",
+    "answer": "var function scope çalışır ve hoist edilir. let ve const block scope çalışır; const yeniden atanamaz, let yeniden atanabilir.",
+    "tags": ["variables", "scope", "hoisting"]
+  },
+  {
+    "id": "javascript-002",
+    "category": "javascript",
+    "difficulty": "kolay",
+    "question": "== ve === operatörleri arasındaki fark nedir?",
+    "answer": "== karşılaştırmadan önce tip dönüşümü yapabilir. === hem değeri hem tipi karşılaştırır ve genellikle daha güvenli tercihtir.",
+    "tags": ["operators", "type-coercion", "comparison"]
+  },
+  {
+    "id": "javascript-003",
+    "category": "javascript",
+    "difficulty": "orta",
+    "question": "Promise nedir?",
+    "answer": "Asenkron bir işlemin gelecekte tamamlanma veya hata durumunu temsil eden yapıdır. pending, fulfilled ve rejected durumları vardır.",
+    "tags": ["async", "promise", "javascript"]
+  },
+  {
+    "id": "javascript-004",
+    "category": "javascript",
+    "difficulty": "orta",
+    "question": "Closure nedir?",
+    "answer": "Bir fonksiyonun, tanımlandığı scope'taki değişkenlere dışarıdan çalıştırılsa bile erişebilmesidir. Özellikle veri saklama ve factory fonksiyonlarda görülür.",
+    "tags": ["closure", "scope", "function"]
+  },
+  {
+    "id": "javascript-005",
+    "category": "javascript",
+    "difficulty": "orta",
+    "question": "Event loop ne işe yarar?",
+    "answer": "JavaScript'in tek thread üzerinde senkron kod, microtask ve macrotask sırasını yönetmesini sağlar. Bu sayede asenkron işlemler bloklamadan çalışır.",
+    "tags": ["event-loop", "async", "runtime"]
+  },
+  {
+    "id": "sql-001",
+    "category": "sql",
+    "difficulty": "kolay",
+    "question": "INNER JOIN ile LEFT JOIN arasındaki fark nedir?",
+    "answer": "INNER JOIN sadece iki tabloda da eşleşen kayıtları getirir. LEFT JOIN soldaki tablonun tüm kayıtlarını, sağdan eşleşenleri veya yoksa null değerleri getirir.",
+    "tags": ["join", "query", "tables"]
+  },
+  {
+    "id": "sql-002",
+    "category": "sql",
+    "difficulty": "kolay",
+    "question": "GROUP BY ne için kullanılır?",
+    "answer": "Kayıtları belirli kolonlara göre gruplamak ve COUNT, SUM, AVG gibi aggregate fonksiyonlarla özet sonuç üretmek için kullanılır.",
+    "tags": ["group-by", "aggregate", "query"]
+  },
+  {
+    "id": "sql-003",
+    "category": "sql",
+    "difficulty": "orta",
+    "question": "WHERE ve HAVING arasındaki fark nedir?",
+    "answer": "WHERE gruplama yapılmadan önce satırları filtreler. HAVING ise GROUP BY sonrası oluşan grupları filtreler.",
+    "tags": ["where", "having", "filter"]
+  },
+  {
+    "id": "sql-004",
+    "category": "sql",
+    "difficulty": "orta",
+    "question": "Index nedir, neden kullanılır?",
+    "answer": "Index, tablodaki verilere daha hızlı erişmek için oluşturulan yardımcı veri yapısıdır. Okuma performansını artırabilir ama yazma işlemlerinde ek maliyet oluşturur.",
+    "tags": ["index", "performance", "database"]
+  },
+  {
+    "id": "sql-005",
+    "category": "sql",
+    "difficulty": "orta",
+    "question": "Transaction nedir?",
+    "answer": "Birden fazla veritabanı işleminin tek bir bütün gibi çalıştırılmasıdır. İşlemler başarılıysa commit edilir, hata olursa rollback ile geri alınır.",
+    "tags": ["transaction", "commit", "rollback"]
+  },
+  {
+    "id": "oop-001",
+    "category": "oop",
+    "difficulty": "kolay",
+    "question": "Encapsulation nedir?",
+    "answer": "Veriyi ve o veriye ait davranışları aynı sınıfta toplamak, dış erişimi kontrollü hale getirmektir. Amaç iç detayı saklayıp güvenli bir arayüz sunmaktır.",
+    "tags": ["encapsulation", "class", "access-control"]
+  },
+  {
+    "id": "oop-002",
+    "category": "oop",
+    "difficulty": "kolay",
+    "question": "Inheritance nedir?",
+    "answer": "Bir sınıfın başka bir sınıftan özellik ve davranış devralmasıdır. Ortak kodu paylaşmak için kullanılır, ancak gereksiz hiyerarşi kurmaktan kaçınmak gerekir.",
+    "tags": ["inheritance", "class", "reuse"]
+  },
+  {
+    "id": "oop-003",
+    "category": "oop",
+    "difficulty": "orta",
+    "question": "Polymorphism nedir?",
+    "answer": "Aynı arayüz veya metot çağrısının farklı nesnelerde farklı davranışlar üretmesidir. Kodun somut sınıfa daha az bağımlı olmasını sağlar.",
+    "tags": ["polymorphism", "interface", "method"]
+  },
+  {
+    "id": "oop-004",
+    "category": "oop",
+    "difficulty": "orta",
+    "question": "Interface ile abstract class arasındaki fark nedir?",
+    "answer": "Interface genellikle davranış sözleşmesi tanımlar. Abstract class ortak alan, ortak metot ve bazı hazır implementasyonları taşıyabilir.",
+    "tags": ["interface", "abstract-class", "design"]
+  },
+  {
+    "id": "oop-005",
+    "category": "oop",
+    "difficulty": "orta",
+    "question": "Single Responsibility Principle ne anlatır?",
+    "answer": "Bir sınıfın veya modülün değişmek için tek bir nedeni olmalıdır. Çok farklı sorumlulukları aynı yerde toplamak bakımı zorlaştırır.",
+    "tags": ["solid", "srp", "architecture"]
+  },
+  {
+    "id": "html-css-001",
+    "category": "html-css",
+    "difficulty": "kolay",
+    "question": "Semantic HTML neden önemlidir?",
+    "answer": "Sayfanın anlamını tarayıcıya, arama motorlarına ve ekran okuyuculara daha doğru anlatır. Erişilebilirlik ve bakım kolaylığı sağlar.",
+    "tags": ["semantic-html", "accessibility", "seo"]
+  },
+  {
+    "id": "html-css-002",
+    "category": "html-css",
+    "difficulty": "kolay",
+    "question": "CSS box model nedir?",
+    "answer": "Bir elementin content, padding, border ve margin alanlarından oluşan yerleşim modelidir. Elementin ekranda kapladığı alanı anlamak için temeldir.",
+    "tags": ["box-model", "layout", "css"]
+  },
+  {
+    "id": "html-css-003",
+    "category": "html-css",
+    "difficulty": "orta",
+    "question": "Flexbox ve CSS Grid arasındaki temel fark nedir?",
+    "answer": "Flexbox tek boyutlu hizalama için uygundur; satır veya sütun ekseninde çalışır. Grid iki boyutlu, satır ve sütun kontrollü layout'lar için daha uygundur.",
+    "tags": ["flexbox", "grid", "layout"]
+  },
+  {
+    "id": "html-css-004",
+    "category": "html-css",
+    "difficulty": "orta",
+    "question": "position: relative ve position: absolute farkı nedir?",
+    "answer": "relative elementin normal akıştaki yerini koruyarak konum değiştirir. absolute en yakın positioned ancestor'a göre konumlanır ve normal akıştan çıkar.",
+    "tags": ["position", "layout", "css"]
+  },
+  {
+    "id": "html-css-005",
+    "category": "html-css",
+    "difficulty": "kolay",
+    "question": "Responsive tasarımda hangi yaklaşımlar kullanılır?",
+    "answer": "Esnek grid, yüzde tabanlı ölçüler, media query, fluid görseller ve mobil öncelikli CSS kullanılır. Amaç farklı ekranlarda okunabilir ve kullanılabilir arayüz sağlamaktır.",
+    "tags": ["responsive", "media-query", "mobile"]
+  },
+  {
+    "id": "hr-001",
+    "category": "hr",
+    "difficulty": "kolay",
+    "question": "Kendinden kısaca bahseder misin?",
+    "answer": "Eğitimini, kullandığın teknolojileri, yaptığın projeleri ve junior rol için neden hazır olduğunu 1-2 dakikada net anlatmalısın.",
+    "tags": ["intro", "communication", "career"]
+  },
+  {
+    "id": "hr-002",
+    "category": "hr",
+    "difficulty": "kolay",
+    "question": "Neden bu pozisyona başvurdun?",
+    "answer": "Rolün teknoloji, öğrenme alanı ve sorumluluklarıyla kendi hedeflerin arasında bağlantı kurmalısın. Genel cevap yerine şirkete özel neden vermek daha güçlüdür.",
+    "tags": ["motivation", "company", "role"]
+  },
+  {
+    "id": "hr-003",
+    "category": "hr",
+    "difficulty": "orta",
+    "question": "Zorlandığın bir teknik problemi nasıl çözdün?",
+    "answer": "Problemi, denediğin yolları, kimden destek aldığını ve çıkan sonucu yapılandırarak anlatmalısın. Öğrenme ve sistemli ilerleme vurgusu önemlidir.",
+    "tags": ["problem-solving", "experience", "communication"]
+  },
+  {
+    "id": "hr-004",
+    "category": "hr",
+    "difficulty": "orta",
+    "question": "Takım içinde fikir ayrılığı yaşarsan ne yaparsın?",
+    "answer": "Önce teknik gerekçeleri dinleyip ortak hedefi netleştirmek gerekir. Gerekirse küçük bir deneme, kod incelemesi veya ekip kararıyla ilerlenir.",
+    "tags": ["teamwork", "conflict", "communication"]
+  },
+  {
+    "id": "hr-005",
+    "category": "hr",
+    "difficulty": "orta",
+    "question": "Maaş beklentin nedir?",
+    "answer": "Piyasa araştırmasına, rolün kapsamına ve yan haklara göre aralık vermek uygundur. Kesin sayıdan önce pozisyonun detaylarını anladığını göstermek iyi olur.",
+    "tags": ["salary", "interview", "expectation"]
+  }
+]
